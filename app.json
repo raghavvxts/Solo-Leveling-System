@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Solo Leveling System",
+    "slug": "solo-leveling-system",
+    "scheme": "sololeveling",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./peakpx.jpg",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "web": {
+      "bundler": "metro",
+      "favicon": "./peakpx.jpg"
+    }
+  }
+}
